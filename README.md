@@ -1,33 +1,21 @@
-# Hey there 👋
+# Alam Sajjad — WordPress & Full-Stack Developer
 
-I'm Sajjad, a Full Stack & WordPress Developer with 3+ years of experience.
+I build modern business websites, WooCommerce stores, dashboards and web applications — 3+ years WordPress, 5-star freelance on Fiverr/Upwork since 2022.
 
-I enjoy building modern websites and web applications using React, Next.js, Node.js, PHP, and WordPress.
+**Based in:** Bahria Town, Rawalpindi / Islamabad, Pakistan · Open to remote and onsite roles
 
-I also work with WooCommerce, API integrations, SEO, and AI-powered solutions.
+## What I do
+- **WordPress:** custom themes, WooCommerce, Elementor/Divi, PHP, API integrations, performance & SEO
+- **Full-stack:** React, Next.js, Node.js, MERN, dashboards, portals, authentication & role-based access
+- **Also:** AI/automation, e-commerce, website management
 
-This is my GitHub space where I share projects, experiments, and things I'm learning. I believe in building useful things, writing clean code, and continuously improving my skills.
+## Featured work
+- **Mango Juice** — cinematic product website · [Live](https://mango-juice-green.vercel.app/) · [Code](https://github.com/alamsajjad3646/mango-juice)
+- **Jewel Dot** — jewellery e-commerce · [Live](https://jeweldot.site.je/)
+- **DevOcean Invoice Manager** — invoice dashboard with professional PDFs, payments, reports, team management (Next.js + MongoDB)
 
----
+## Tech stack
+WordPress · WooCommerce · PHP · JavaScript · TypeScript · React · Next.js · Node.js · MongoDB · REST APIs · Git/GitHub
 
-## 🛠️ Tools & Tech
-
-- **Frontend:** HTML, CSS, JavaScript, React, Next.js
-- **Backend:** Node.js, PHP
-- **CMS:** WordPress, WooCommerce
-- **Tools:** Git, GitHub, VS Code
-- **Exploring:** AI Automation, AI Chatbots
-
----
-
-## 👨‍💻 A Bit About Me
-
-- 💻 I love building websites and web applications.
-- 🚀 Always exploring new technologies.
-- 🤖 Interested in AI and automation.
-- 🌱 Currently improving my full-stack development skills.
-- 🎯 My goal is to build products that solve real-world problems.
-
----
-
-*Building, learning, and improving — one project at a time.* 🚀
+## Contact
+alamsajjad.work@gmail.com · Rawalpindi / Islamabad, Pakistan
